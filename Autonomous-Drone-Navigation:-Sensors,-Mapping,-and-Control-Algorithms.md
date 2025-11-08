@@ -60,8 +60,24 @@ This uses light detection and ranging sensors to scan the environment by sending
 ![alt](https://www.thedroneu.com/wp-content/uploads/2025/04/slam2.png)
 This uses a sophisticated RGB-D camera, which captures color images and depth information. This results in a high depth perception, improving navigation and accuracy. This creates a very high resolution 3D model, due to combining visual and depth data. 
 
+# Path Planning Algorithms
+In order to ensure a safe and efficient flight to the drone's destination, path planning algorithms are used. These algorithms enable the drone to perceive its surrounding environment and compute an original path using onboard computational mapping systems and sensors. 
+
+For global path planning, where the autonomous drone computes an optimal collision free route to the destination, common algorithms used include Dijkstra's Algoithm and A*. 
+
+* **Dijkstra's Algorithm**: 
+This algorithm is a common one used for finding the shortest and most optimized distances between two points. It uses a graph, and finds the shortest paths from the starting point to all vertices by iteratively traversing through nodes and updating distances to adjacent nodes. It can be optimized to perform quickly, however it might not be the most efficient when a lot of vertices exist on the map. 
+
+![alt](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*rX7jt8J61Pyeu6Qb98mXUg.jpeg)
+
+* **A\* Algorithm**
+This algorithm focuses on searching the shortest path towards the destination point, as opposed to the shortest path to every vertex. It uses a heuristic h(u) to calculate the cost of a particular vertex in the graph. As long as the value is lower than/equal to actual distance, the heuristic is admissible and can compute an optimal path. The value of heuristic can have an impact on time complexity of algorithm. Variations of this algorithm have also been proposed for online path planning, such as D\* and Theta*, but are generally not preferred over A\* because of their slower time complexity. 
+![alt](https://cdn.educba.com/academy/wp-content/uploads/2024/05/A-star-Algorithm.jpg)
+
 # Conclusion
-Word Count: 740
+Autonomous Drone Navigation incorporates a combination of sensors, mapping, and control algorithms to operate without human intervention. Through different levels of autonomy and layered architecture, these drones can perform complex tasks that aren't possible with regular drones. They can revolutionize different technologies, including emergency responses, film-making, agriculture, and other important areas. 
+
+Word Count: 1002
 
 # Resources
 1. [https://www.grepow.com/blog/what-are-autonomous-drones.html](https://www.grepow.com/blog/what-are-autonomous-drones.html)
@@ -70,3 +86,5 @@ Word Count: 740
 4. [https://bonvaero.com/autonomous-drones/](https://bonvaero.com/autonomous-drones/)
 5. [https://www.meegle.com/en_us/topics/autonomous-drones/autonomous-drone-perception-systems](https://www.meegle.com/en_us/topics/autonomous-drones/autonomous-drone-perception-systems)
 6. [https://www.thedroneu.com/blog/slam-technology/](https://www.thedroneu.com/blog/slam-technology/)
+7. [https://www.mdpi.com/2504-446X/7/3/169](https://www.mdpi.com/2504-446X/7/3/169)
+8. [https://miro.medium.com/v2/resize:fit:1400/format:webp/1*rX7jt8J61Pyeu6Qb98mXUg.jpeg](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*rX7jt8J61Pyeu6Qb98mXUg.jpeg)
